@@ -1,5 +1,5 @@
 import { useState } from "react";
-import profImg from "../assets/Prof.jpg";
+import profImg from "../assets/WebProf.png";
 
 type NavItem = "Home" | "About" | "Projects" | "Research" | "Contact";
 
