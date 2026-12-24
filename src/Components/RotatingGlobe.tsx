@@ -53,7 +53,7 @@ export default function RotatingGlobe({
   className = "",
 }: RotatingGlobeProps) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const pointsRef = useRef<GlobePoint[]>([]);
+  const pointsRef = useRef<GlobePoint[] | undefined>(undefined);
   const rotRef = useRef(0);
   const frameRef = useRef<number | undefined>(undefined);
 
