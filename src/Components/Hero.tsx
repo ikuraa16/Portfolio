@@ -4,7 +4,7 @@ interface HeroProps {
   cvUrl?: string;
 }
 
-export default function Hero({ cvUrl = "/cv.pdf" }: HeroProps) {
+export default function Hero({ cvUrl = "../src/assets/AguilarResume.pdf" }: HeroProps) {
   return (
     <section
       id="home"
@@ -35,7 +35,7 @@ export default function Hero({ cvUrl = "/cv.pdf" }: HeroProps) {
           </a>
           <a
             href={cvUrl}
-            target="_blank"
+            target=""
             rel="noreferrer"
             className="rounded-full border border-white/15 bg-white/3 px-6 py-3 text-sm font-medium text-slate-200 transition hover:border-cyan-400/50 hover:text-cyan-300"
           >
@@ -61,8 +61,6 @@ export default function Hero({ cvUrl = "/cv.pdf" }: HeroProps) {
           </div>
 
           <div className="mt-4 flex items-center justify-between font-mono text-[11px] tracking-[0.18em] uppercase">
-            <span className="text-slate-500">FIG 01 / GLOBAL TELEMETRY</span>
-            <span className="text-cyan-400">WIREFRAME MODEL</span>
           </div>
         </div>
       </div>

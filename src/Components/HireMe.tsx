@@ -7,7 +7,7 @@ interface HireMeProps {
 }
 
 export default function HireMe({
-  contactEmail = "ikura16@proton.me",
+  contactEmail = "cayrilaguilar1@gmail.com",
 }: HireMeProps) {
   const [senderName, setSenderName] = useState("");
   const [senderEmail, setSenderEmail] = useState("");
