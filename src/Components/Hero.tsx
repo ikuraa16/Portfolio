@@ -1,10 +1,11 @@
 import RotatingGlobe from "./RotatingGlobe";
+import defaultCvUrl from "../assets/AguilarResume.pdf";
 
 interface HeroProps {
   cvUrl?: string;
 }
 
-export default function Hero({ cvUrl = "../src/assets/AguilarResume.pdf" }: HeroProps) {
+export default function Hero({ cvUrl = defaultCvUrl }: HeroProps) {
   return (
     <section
       id="home"
@@ -35,8 +36,8 @@ export default function Hero({ cvUrl = "../src/assets/AguilarResume.pdf" }: Hero
           </a>
           <a
             href={cvUrl}
-            target=""
-            rel="noreferrer"
+            target="_blank"
+            rel="noopener noreferrer"
             className="rounded-full border border-white/15 bg-white/3 px-6 py-3 text-sm font-medium text-slate-200 transition hover:border-cyan-400/50 hover:text-cyan-300"
           >
             View CV
@@ -60,8 +61,7 @@ export default function Hero({ cvUrl = "../src/assets/AguilarResume.pdf" }: Hero
             <RotatingGlobe />
           </div>
 
-          <div className="mt-4 flex items-center justify-between font-mono text-[11px] tracking-[0.18em] uppercase">
-          </div>
+          <div className="mt-4 flex items-center justify-between font-mono text-[11px] tracking-[0.18em] uppercase" />
         </div>
       </div>
     </section>
